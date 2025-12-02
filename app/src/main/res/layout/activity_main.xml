@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+
+
+    <RelativeLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:padding="20dp"
+        tools:context=".MainActivity">
+
+        <ImageButton
+            android:id="@+id/btnVoltar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/baseline_subdirectory_arrow_left_24"
+            android:contentDescription="Voltar"
+
+            />
+
+        <ImageView
+            android:id="@+id/Usuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/baseline_account_circle_24"
+            android:layout_toEndOf="@id/ArrowBack"
+            android:layout_marginStart="170dp"
+            android:layout_marginTop="18dp"
+
+            />
+
+
+        <TextView
+            android:id="@+id/ArrowBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Voltar"
+            android:layout_toEndOf="@id/btnVoltar"
+            android:textSize="15sp"
+            android:textColor="#000"
+            android:layout_centerHorizontal="true" />
+
+        <EditText
+            android:id="@+id/searchBar"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Buscar produto..."
+            android:paddingHorizontal="16dp"
+            android:layout_below="@id/ArrowBack"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:layout_marginTop="20dp" />
+
+        <!-- TÍTULO PRINCIPAL -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Produtos em Oferta"
+            android:textStyle="bold"
+            android:textSize="32sp"
+            android:layout_below="@id/searchBar"
+            android:textColor="#000"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp" />
+
+        <!-- CARD 1 -->
+        <RelativeLayout
+            android:id="@+id/card1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTitulo"
+            android:layout_marginTop="40dp"
+            android:layout_centerHorizontal="true"
+            android:padding="30dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:radius="16dp">
+
+            <ImageView
+                android:id="@+id/bola1"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/apple"
+                android:elevation="16dp"
+                android:layout_marginEnd="20dp" />
+
+            <TextView
+                android:id="@+id/tvMeetupTitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Apple Watch SE 3"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:textSize="22sp"
+                android:textColor="#212121"
+                android:layout_toEndOf="@id/bola1" />
+
+            <TextView
+                android:id="@+id/tvMeetupDescricao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A partir de R$ 320,00 "
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_below="@id/tvMeetupTitulo"
+                android:layout_toEndOf="@id/bola1"
+                android:layout_marginTop="6dp" />
+
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_below="@id/tvMeetupDescricao"
+                android:layout_marginStart="150dp"
+                android:backgroundTint="#000"
+                android:textColorHint="#fff"
+                android:layout_marginTop="5dp"
+                android:hint="Comprar"
+                />
+
+        </RelativeLayout>
+
+        <!-- CARD 2 -->
+        <RelativeLayout
+            android:id="@+id/card2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card1"
+            android:layout_marginTop="20dp"
+            android:padding="30dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:radius="14dp">
+
+            <ImageView
+                android:id="@+id/bola2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/robo"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="20dp" />
+
+            <TextView
+                android:id="@+id/Tenis"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Robo aspirador Inteligente Xiaomi"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#212121"
+                android:layout_toEndOf="@id/bola2" />
+
+            <TextView
+                android:id="@+id/tvFeiraDescricao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A partir de R$ 3.299"
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_below="@id/Tenis"
+                android:layout_toEndOf="@id/bola2"
+                android:layout_marginTop="6dp" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_below="@id/tvFeiraDescricao"
+                android:layout_marginStart="150dp"
+                android:backgroundTint="#000"
+                android:textColorHint="#fff"
+                android:layout_marginTop="5dp"
+                android:hint="Comprar"
+                />
+
+        </RelativeLayout>
+
+        <!-- CARD 3 -->
+        <RelativeLayout
+            android:id="@+id/card3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card2"
+            android:layout_marginTop="20dp"
+            android:padding="30dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:radius="14dp">
+
+
+
+            <ImageView
+                android:id="@+id/bola3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/notebook"
+                android:padding="10dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="20dp" />
+
+            <TextView
+                android:id="@+id/tvConferenciaTitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Samsung Galaxy Book4 Intel® Core™ i5-1335U"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#212121"
+                android:layout_toEndOf="@id/bola3" />
+
+            <TextView
+                android:id="@+id/tvConferenciaDescricao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A partir de R$ 4.699,99"
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_below="@id/tvConferenciaTitulo"
+                android:layout_toEndOf="@id/bola3"
+                android:layout_marginTop="6dp" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_below="@id/tvConferenciaDescricao"
+                android:layout_marginStart="150dp"
+                android:backgroundTint="#000"
+                android:layout_marginTop="5dp"
+                android:textColorHint="#fff"
+                android:hint="Comprar"
+                />
+
+
+        </RelativeLayout>
+
+        <!-- CARD 4 -->
+        <RelativeLayout
+            android:id="@+id/card4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card3"
+            android:layout_marginTop="20dp"
+            android:padding="30dp"
+            android:background="#FFFFFF"
+            android:elevation="20dp"
+            android:radius="14dp">
+
+
+
+            <ImageView
+                android:id="@+id/bola4"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/jbl"
+                android:padding="10dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="20dp" />
+
+            <TextView
+                android:id="@+id/descricao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="JBL Caixa de Som, Boombox 3, Bluetooth"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#212121"
+                android:layout_toEndOf="@id/bola4" />
+
+            <TextView
+                android:id="@+id/teste"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A partir de R$ 1.664,10"
+                android:textSize="18sp"
+                android:elevation="20dp"
+                android:textColor="#555555"
+                android:layout_below="@id/bola4"
+                android:layout_toEndOf="@id/bola4"
+                android:layout_marginTop="6dp" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_below="@id/teste"
+                android:layout_marginStart="150dp"
+                android:backgroundTint="#000"
+                android:textColorHint="#fff"
+                android:layout_marginTop="5dp"
+                android:hint="Comprar"
+                />
+
+
+
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+</ScrollView>
